@@ -1,0 +1,6 @@
+{
+  "name": "BUMDes Digital Hub",
+  "description": "Sistem informasi terintegrasi untuk Badan Usaha Milik Desa (BUMDes), mencakup manajemen armada logistik, inventaris gudang, dan rekonsiliasi agen BRILink.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
